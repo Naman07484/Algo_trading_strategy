@@ -1,1 +1,0 @@
-# Algo_trading_strategy
